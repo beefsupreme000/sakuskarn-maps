@@ -39,8 +39,10 @@ Fallback: `!map -mapsize 20x15 -options c50 -mapbg https://raw.githubusercontent
 
 **Trigger zones (check these squares):**
 - **Harpoon Lines:** fire the first time a non-monster moves into or across **row 8 between E8 and R8**. Every non-monster on the map then makes a DC 14 Dex save; on a failure it takes 2d8 piercing and is Restrained (escape DC 14 Str, or cut a line: AC 12, 5 HP). This fires once.
+  - *Read when triggered:* "As your foot comes down past the line of bleached bones, a bell rings in the left alcove and every harpoon line between the pillars snaps taut. Barbed cables whip across the shallows at chest height, dragging the hanging boots with them."
 - **Bell Winch:** usable from any square touching **B6:C7** (that is, **A5:D8**). It takes an action and a DC 12 Str check, and it disarms the trap or frees everyone Restrained. 1EelHound starts on D7 to block it.
 - **Glowflare (global):** at initiative 20, it affects everyone; no squares involved.
+  - *Read when triggered:* "Every coral branch in the cavern pulses at once, a silent white-teal flash that sears straight through your eyelids."
 
 **Monsters:** Merrows wait just north of the bone line to harpoon-pull people across it, 1EelHound guards the Bell Winch, and 2EelHound lurks south of the line to flank.
 
@@ -81,6 +83,7 @@ Fallback: `!map -mapsize 18x14 -options c50 -mapbg https://raw.githubusercontent
 
 **Trigger zones (check these squares):**
 - **Sluice Current:** the moment a creature **enters F5:M11** (first time on a turn), or if it starts its turn there, it makes a DC 14 Str save. On a failure it moves 10 ft (2 squares) north toward **I2:J2**, and if that brings it to **row 2** it takes 2d6 bludgeoning. The Archelon on I4 is right where the current dumps people.
+  - *Read when triggered:* "The glittering silt grips your legs like a living thing, and the whole pool lurches toward the barred sluice mouth, hauling you with it."
 - **Sluice Wheel:** usable from any square touching **K2:M3** (that is, **J1:N4**). It takes an action and a DC 14 Str check to end the current.
 - **Glowflare (global):** at initiative 20, it affects everyone.
 
@@ -123,6 +126,7 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 
 **Trigger zones (check these squares):**
 - **Rotted Deck:** the moment a creature **steps onto D7:S10** (first time on a turn; the quarterdeck **P6:S9** counts), or if it starts its turn there, it makes a DC 13 Dex save. On a failure it falls Prone into the pool, within 5 ft of the shark; move its token next to GiantShark.
+  - *Read when triggered:* "The planks groan under your weight, then burst into wet splinters, and you drop into the black water below. Something large turns toward the splash."
 - **Bilge Valve:** usable from any square touching **K8** (that is, **J7:L9**). It takes an action and a DC 13 Str check to drain the pool.
 - **Glowflare (global):** at initiative 20, it affects everyone.
 
@@ -164,6 +168,7 @@ Fallback: `!map -mapsize 16x14 -options c50 -mapbg https://raw.githubusercontent
 
 **Trigger zones (check these squares):**
 - **Fry Swarm:** the moment a creature **enters G5:K10** (first time on a turn), or if it starts its turn there, it makes a DC 14 Con save, taking 2d6 piercing on a failure. CoralDrake (I7) starts inside it, and WaterLeaper (F8) grapples people into it.
+  - *Read when triggered:* "The glowing water boils with thousands of needle-toothed fry, and they swarm your legs in a stinging, biting cloud."
 - **Egg Clutch:** at **L2:O5** (AC 11, 15 HP); hit it with melee from **K1:P6**, or with any ranged attack. Destroying it ends Fry Swarm.
 - **Glowflare (global):** at initiative 20, it affects everyone.
 
@@ -212,7 +217,9 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 
 **Trigger zones (check these squares):**
 - **Stormglass Surge (replaces Glowflare):** at initiative 20, every creature **not** on a dry ledge (**H2:O4**, **C13:G17** or **R13:V17**) makes a DC 16 Dex save. On a failure it takes 2d10 lightning and can't take reactions until the end of its next turn. Destroying the Spire (**K8:N12**, AC 16, 50 HP) ends it.
+  - *Read when triggered:* "The Spire hums, then splits the dark with a blinding arc that races across the surface of the pool, and every drop of water around you crackles with lightning."
 - **Maelstrom Thrash:** triggers once, when Ssevarrun is first bloodied, against every creature **within 3 squares of the eel's token**. DC 18 Str save; on a failure, 4d10 bludgeoning, a push of 3 squares away and Prone.
+  - *Read when triggered:* "Bleeding and furious, Ssevarrun coils and lashes out in a full-body spin, churning the pool into a roaring whirlpool that hurls everything near it aside."
 - **Climbing onto a ledge:** costs an action and a DC 12 Athletics check from an adjacent water square.
 
 **Monster:**
