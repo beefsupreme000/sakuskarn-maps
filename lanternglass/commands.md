@@ -71,7 +71,11 @@ Then, as its own message:
 !map
 ```
 
-Suggested party start (south shallows): **I14, J14, K14, L14**.
+**Starting area:** post this after the `!map` so players place their own tokens:
+
+```
+**Starting area:** place your token anywhere in **I13:L14** (south shallows) with `!map -t YourName|SQ`.
+```
 
 ---
 
@@ -114,7 +118,11 @@ Then, as its own message:
 
 The Lorelei starts on the dry perch. The Archelon starts in the water at the sluice mouth, ready to bite whatever the current delivers.
 
-Suggested party start (south rim): **H13, I13, J13, K13**.
+**Starting area:** post this after the `!map` so players place their own tokens:
+
+```
+**Starting area:** place your token anywhere in **H12:K13** (south rim, out of the silt pool) with `!map -t YourName|SQ`.
+```
 
 ---
 
@@ -157,7 +165,11 @@ Then, as its own message:
 
 The hag starts on the quarterdeck. The shark starts in the south pool (a Huge token at **I12** covers **I12:K14**).
 
-Suggested party start (southern coral shelf): **F15, G15, H15, I15**.
+**Starting area:** post this after the `!map` so players place their own tokens:
+
+```
+**Starting area:** place your token anywhere in **F14:I15** (southern coral shelf, off the rotted deck) with `!map -t YourName|SQ`.
+```
 
 ---
 
@@ -199,7 +211,11 @@ Then, as its own message:
 
 The drake starts camouflaged in the center of the nursery pool (a Large token at **I7** covers **I7:J8**). The leaper starts on the western pool rim, ready to grapple targets into the swarm.
 
-Suggested party start (southern shelves): **G13, H13, I13, J13**.
+**Starting area:** post this after the `!map` so players place their own tokens:
+
+```
+**Starting area:** place your token anywhere in **G12:J13** (southern shelves, out of the fry swarm) with `!map -t YourName|SQ`.
+```
 
 ---
 
@@ -250,4 +266,8 @@ Then, as its own message:
 
 Ssevarrun starts hidden in the water south of the spire (a Huge token at **I11** covers **I11:K13**). If your Dragon Eel stat block is Gargantuan, use `Size: G` and shift the origin to **I10**.
 
-Suggested party start (southwest dry ledge): **D15, E15, F15, E16**.
+**Starting area:** post this after the `!map` so players place their own tokens:
+
+```
+**Starting area:** place your token anywhere in **D15:F16** (southwest dry ledge, safe from the Surge) with `!map -t YourName|SQ`.
+```
