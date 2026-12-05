@@ -280,7 +280,8 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 !multiline
 !init remove Glowflare
 !init add 0 "Stormglass Surge" -p 20 -desc "Init 20: each creature not on a dry ledge makes a DC 16 Dex save. Fail: 2d10 lightning and no reactions until end of its next turn. Destroy the Spire (K8:N12, AC 16, 50 HP) to end it."
-!init madd "Dragon Eel" -name Ssevarrun -note "Location: I11 | Size: H"
+!init add 0 Spire -p 1 -ac 16 -hp 50 -note "Location: K9 | Size: H"
+!init madd "Dragon Eel" -name Ssevarrun -note "Location: H12 | Size: H"
 ```
 
 Then, as its own message:
@@ -289,7 +290,7 @@ Then, as its own message:
 !map
 ```
 
-Ssevarrun starts hidden in the water south of the spire (a Huge token at **I11** covers **I11:K13**). If your Dragon Eel stat block is Gargantuan, use `Size: G` and shift the origin to **I10**.
+Ssevarrun starts hidden in the water south of the spire (a Huge token at **H12** covers **H12:J14**, clear of the Spire). The Spire is its own combatant (AC 16, 50 HP) so players can target it.
 
 **Starting area (D15:F17, southwest dry ledge, safe from the Surge):** after the `!map`, draw it and tell players:
 
