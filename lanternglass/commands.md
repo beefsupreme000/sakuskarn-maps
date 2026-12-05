@@ -35,13 +35,14 @@ Fallback: `!map -mapsize 20x15 -options c50 -mapbg https://raw.githubusercontent
 - **Harpoon lines:** taut cables strung between the four coral pillars (around **H4**, **P4**, **G12**, **O12**) and smaller posts, with sailors' boots hanging from them.
 - **Bell Winch (interactable):** left alcove at **B7** (the winch body sits on **B6:C7**). An action and a DC 12 Strength check slackens the lines.
 
-**Monsters (start north of the bone line, plus one hound covering the winch approach):**
+**Monsters:** Merrows wait just north of the bone line to harpoon-pull people across it, EelHound1 guards the Bell Winch, and EelHound2 lurks south of the line to flank.
 
 ```
-!init madd Merrow -name Merrow1 -note "Location: J4 | Size: L"
-!init madd Merrow -name Merrow2 -note "Location: N5 | Size: L"
-!init madd "Eel Hound" -name EelHound1 -note "Location: E10 | Size: M"
-!init madd "Eel Hound" -name EelHound2 -note "Location: Q6 | Size: M"
+!init madd Merrow -name Merrow1 -note "Location: G6 | Size: L"
+!init madd Merrow -name Merrow2 -note "Location: O6 | Size: L"
+!init madd "Eel Hound" -name EelHound1 -note "Location: D7 | Size: M"
+!init madd "Eel Hound" -name EelHound2 -note "Location: Q9 | Size: M"
+!map
 ```
 
 Suggested party start (south shallows): **I14, J14, K14, L14**.
@@ -70,6 +71,7 @@ Fallback: `!map -mapsize 18x14 -options c50 -mapbg https://raw.githubusercontent
 ```
 !init madd Lorelei -name Lorelei -note "Location: E4 | Size: M"
 !init madd Archelon -name Archelon -note "Location: I4 | Size: L"
+!map
 ```
 
 The Lorelei starts on the dry perch. The Archelon starts in the water at the sluice mouth, ready to bite whatever the current delivers.
@@ -100,6 +102,7 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 ```
 !init madd "Sea Hag" -name SeaHag -note "Location: Q7 | Size: M"
 !init madd "Giant Shark" -name GiantShark -note "Location: I12 | Size: H"
+!map
 ```
 
 The hag starts on the quarterdeck. The shark starts in the south pool (a Huge token at **I12** covers **I12:K14**).
@@ -129,6 +132,7 @@ Fallback: `!map -mapsize 16x14 -options c50 -mapbg https://raw.githubusercontent
 ```
 !init madd "Coral Drake" -name CoralDrake -note "Location: I7 | Size: L"
 !init madd "Water Leaper" -name WaterLeaper -note "Location: F8 | Size: M"
+!map
 ```
 
 The drake starts camouflaged in the center of the nursery pool (a Large token at **I7** covers **I7:J8**). The leaper starts on the western pool rim, ready to grapple targets into the swarm.
@@ -164,6 +168,7 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 
 ```
 !init madd "Dragon Eel" -name Ssevarrun -note "Location: I11 | Size: H"
+!map
 ```
 
 Ssevarrun starts hidden in the water south of the spire (a Huge token at **I11** covers **I11:K13**). If your Dragon Eel stat block is Gargantuan, use `Size: G` and shift the origin to **I10**.
