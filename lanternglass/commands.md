@@ -171,7 +171,7 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 ```
 !multiline
 !init madd "Sea Hag" -name SeaHag -note "Location: Q7 | Size: M"
-!init madd "Giant Shark" -name GiantShark -note "Location: I12 | Size: H"
+!init madd "Giant Shark" -name GiantShark -note "Location: J11 | Size: H"
 ```
 
 Then, as its own message:
@@ -180,7 +180,7 @@ Then, as its own message:
 !map
 ```
 
-The hag starts on the quarterdeck. The shark starts in the south pool (a Huge token at **I12** covers **I12:K14**).
+The hag starts on the quarterdeck. The shark starts in the south pool (a Huge token at **J11** covers **J11:L13**, clear of the start zone).
 
 **Starting area (F14:I16, southern coral shelf, off the rotted deck):** after the `!map`, draw it and tell players:
 
