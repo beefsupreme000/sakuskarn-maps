@@ -19,6 +19,7 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 
 **Moving to the next room (same combat):**
 1. `!tidy` as its own message, to clear dead monsters (if it fails, `!init remove <name>` for each).
+1b. `!map clear` as its own message, to wipe the finished room's overlay and map before setting up the next one.
 2. The next room's `!map` line.
 3. One `!multiline` with `!i reroll` first, then the room's `!init madd` lines, then `!init opt DM -p 20` and `!init opt Glowflare -p 20`.
 4. A bare `!map`, then the room's starting-area overlay and reposition line.
