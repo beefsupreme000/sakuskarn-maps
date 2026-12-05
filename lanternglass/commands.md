@@ -35,6 +35,11 @@ Fallback: `!map -mapsize 20x15 -options c50 -mapbg https://raw.githubusercontent
 - **Harpoon lines:** taut cables strung between the four coral pillars (around **H4**, **P4**, **G12**, **O12**) and smaller posts, with sailors' boots hanging from them.
 - **Bell Winch (interactable):** left alcove at **B7** (the winch body sits on **B6:C7**). An action and a DC 12 Strength check slackens the lines.
 
+**Trigger zones (check these squares):**
+- **Harpoon Lines:** fire the first time a non-monster moves into or across **row 8 between E8 and R8**. Every non-monster on the map then makes a DC 14 Dex save; on a failure it takes 2d8 piercing and is Restrained (escape DC 14 Str, or cut a line: AC 12, 5 HP). This fires once.
+- **Bell Winch:** usable from any square touching **B6:C7** (that is, **A5:D8**). It takes an action and a DC 12 Str check, and it disarms the trap or frees everyone Restrained. EelHound1 starts on D7 to block it.
+- **Glowflare (global):** at initiative 20, it affects everyone; no squares involved.
+
 **Monsters:** Merrows wait just north of the bone line to harpoon-pull people across it, EelHound1 guards the Bell Winch, and EelHound2 lurks south of the line to flank.
 
 ```
@@ -65,6 +70,11 @@ Fallback: `!map -mapsize 18x14 -options c50 -mapbg https://raw.githubusercontent
 - **Dry rock perch:** the pale boulder on the west side of the pool, about **D3:G6**.
 - **Sluice mouth:** the barred stone gate on the far (north) wall at **I2:J2**.
 - **Sluice Wheel (interactable):** the pearl-crusted wheel immediately to the right of the gate, at **L2** (the wheel occupies about **K2:M3**). An action and a DC 14 Strength check closes the sluice and ends the current.
+
+**Trigger zones (check these squares):**
+- **Sluice Current:** any creature that **starts its turn in F5:M11** makes a DC 14 Str save. On a failure it moves 10 ft (2 squares) north toward **I2:J2**, and if that brings it to **row 2** it takes 2d6 bludgeoning. The Archelon on I4 is right where the current dumps people.
+- **Sluice Wheel:** usable from any square touching **K2:M3** (that is, **J1:N4**). It takes an action and a DC 14 Str check to end the current.
+- **Glowflare (global):** at initiative 20, it affects everyone.
 
 **Monsters:**
 
@@ -97,6 +107,11 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 - **Hold hatch:** the dark square opening in the main deck at **J8**.
 - **Bilge Valve (interactable):** the bronze wheel immediately east of the hatch, at **K8**. An action and a DC 13 Strength check drains the pool.
 
+**Trigger zones (check these squares):**
+- **Rotted Deck:** any creature that **ends its turn in D7:S10** (the quarterdeck **P6:S9** counts) makes a DC 13 Dex save. On a failure it falls Prone into the pool, within 5 ft of the shark; move its token next to GiantShark.
+- **Bilge Valve:** usable from any square touching **K8** (that is, **J7:L9**). It takes an action and a DC 13 Str check to drain the pool.
+- **Glowflare (global):** at initiative 20, it affects everyone.
+
 **Monsters:**
 
 ```
@@ -126,6 +141,11 @@ Fallback: `!map -mapsize 16x14 -options c50 -mapbg https://raw.githubusercontent
 - **Nursery pool (Fry Swarm):** the glowing central water, roughly **G5:K10**.
 - **Coral shelves:** terraced dry / damp coral around the pool, especially west, south, and east.
 - **Egg Clutch (interactable):** the cluster of translucent violet eggs on the upper-right ledge, centered on **N3** (the clutch covers about **L2:O5**). AC 11, 15 HP; destroying it ends Fry Swarm.
+
+**Trigger zones (check these squares):**
+- **Fry Swarm:** any creature that **starts its turn in G5:K10** makes a DC 14 Con save, taking 2d6 piercing on a failure. CoralDrake (I7) starts inside it, and WaterLeaper (F8) grapples people into it.
+- **Egg Clutch:** at **L2:O5** (AC 11, 15 HP); hit it with melee from **K1:P6**, or with any ranged attack. Destroying it ends Fry Swarm.
+- **Glowflare (global):** at initiative 20, it affects everyone.
 
 **Monsters:**
 
@@ -163,6 +183,11 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
   - Northwest pillar: **F6** (about **D4:G8**)
   - Northeast pillar: **T6** (about **S4:V8**)
   - South pillar: **L16** (about **K15:N18**)
+
+**Trigger zones (check these squares):**
+- **Stormglass Surge (replaces Glowflare):** at initiative 20, every creature **not** on a dry ledge (**H2:O4**, **C13:G17** or **R13:V17**) makes a DC 16 Dex save. On a failure it takes 2d10 lightning and can't take reactions until the end of its next turn. Destroying the Spire (**K8:N12**, AC 16, 50 HP) ends it.
+- **Maelstrom Thrash:** triggers once, when Ssevarrun is first bloodied, against every creature **within 3 squares of the eel's token**. DC 18 Str save; on a failure, 4d10 bludgeoning, a push of 3 squares away and Prone.
+- **Climbing onto a ledge:** costs an action and a DC 12 Athletics check from an adjacent water square.
 
 **Monster:**
 
