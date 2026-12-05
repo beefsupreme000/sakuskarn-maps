@@ -77,10 +77,10 @@ Then, as its own message:
 !map
 ```
 
-**Starting area:** post this after the `!map` so players place their own tokens:
+**Starting area:** post this after the `!map` so players move their own tokens:
 
 ```
-**Starting area:** place your token anywhere in **I13:L14** (south shallows) with `!map -t YourName|SQ`.
+**Starting area:** move your token anywhere in **I13:L14** (south shallows) with `!move <square>` (e.g. `!move I13`).
 ```
 
 ---
@@ -124,10 +124,10 @@ Then, as its own message:
 
 The Lorelei starts on the dry perch. The Archelon starts in the water at the sluice mouth, ready to bite whatever the current delivers.
 
-**Starting area:** post this after the `!map` so players place their own tokens:
+**Starting area:** post this after the `!map` so players move their own tokens:
 
 ```
-**Starting area:** place your token anywhere in **H12:K13** (south rim, out of the silt pool) with `!map -t YourName|SQ`.
+**Starting area:** move your token anywhere in **H12:K13** (south rim, out of the silt pool) with `!move <square>` (e.g. `!move H12`).
 ```
 
 ---
@@ -171,10 +171,10 @@ Then, as its own message:
 
 The hag starts on the quarterdeck. The shark starts in the south pool (a Huge token at **I12** covers **I12:K14**).
 
-**Starting area:** post this after the `!map` so players place their own tokens:
+**Starting area:** post this after the `!map` so players move their own tokens:
 
 ```
-**Starting area:** place your token anywhere in **F14:I15** (southern coral shelf, off the rotted deck) with `!map -t YourName|SQ`.
+**Starting area:** move your token anywhere in **F14:I15** (southern coral shelf, off the rotted deck) with `!move <square>` (e.g. `!move F14`).
 ```
 
 ---
@@ -217,10 +217,10 @@ Then, as its own message:
 
 The drake starts camouflaged in the center of the nursery pool (a Large token at **I7** covers **I7:J8**). The leaper starts on the western pool rim, ready to grapple targets into the swarm.
 
-**Starting area:** post this after the `!map` so players place their own tokens:
+**Starting area:** post this after the `!map` so players move their own tokens:
 
 ```
-**Starting area:** place your token anywhere in **G12:J13** (southern shelves, out of the fry swarm) with `!map -t YourName|SQ`.
+**Starting area:** move your token anywhere in **G12:J13** (southern shelves, out of the fry swarm) with `!move <square>` (e.g. `!move G12`).
 ```
 
 ---
@@ -272,8 +272,8 @@ Then, as its own message:
 
 Ssevarrun starts hidden in the water south of the spire (a Huge token at **I11** covers **I11:K13**). If your Dragon Eel stat block is Gargantuan, use `Size: G` and shift the origin to **I10**.
 
-**Starting area:** post this after the `!map` so players place their own tokens:
+**Starting area:** post this after the `!map` so players move their own tokens:
 
 ```
-**Starting area:** place your token anywhere in **D15:F16** (southwest dry ledge, safe from the Surge) with `!map -t YourName|SQ`.
+**Starting area:** move your token anywhere in **D15:F16** (southwest dry ledge, safe from the Surge) with `!move <square>` (e.g. `!move D15`).
 ```
