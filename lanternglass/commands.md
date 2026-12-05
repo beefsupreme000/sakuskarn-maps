@@ -18,9 +18,9 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 ```
 
 **Moving to the next room (same combat):**
-1. `!tidy` as its own message, to clear dead monsters.
+1. `!tidy` as its own message, to clear dead monsters (if it fails, `!init remove <name>` for each).
 2. The next room's `!map` line.
-3. One `!multiline` with the room's `!init madd` lines, then `!i reroll`, `!init opt DM -p 20` and `!init opt Glowflare -p 20`.
+3. One `!multiline` with `!i reroll` first, then the room's `!init madd` lines, then `!init opt DM -p 20` and `!init opt Glowflare -p 20`.
 4. A bare `!map`, then the room's starting-area line.
 
 **Condition effects (paste when a condition lands).** A bare condition name does nothing in Avrae, so add the arguments. Avrae attack automation can also miss riders, so after each monster attack check the stat block and add anything it skipped.
