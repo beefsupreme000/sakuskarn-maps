@@ -17,6 +17,17 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 !init add 0 "Glowflare" -p 20 -desc "Init 20: each creature that can see makes a DC 15 Con save. Fail: 2d6 radiant and Blinded until end of its next turn. Eyes shut: auto-success but Blinded until start of its next turn. Reef monsters are immune and have advantage vs Blinded targets."
 ```
 
+**Condition effects (paste when a condition lands).** A bare condition name does nothing in Avrae, so add the arguments. Avrae attack automation can also miss riders, so after each monster attack check the stat block and add anything it skipped.
+
+```
+!init effect <name> Blinded dis -dur 1 -end -desc "Blinded: can't see, attacks vs it have advantage, its attacks have disadvantage."
+!init effect <name> Restrained dis -sdis dex -desc "Restrained: speed 0, attacks vs it have advantage, its attacks have disadvantage, disadvantage on Dex saves."
+!init effect <name> Poisoned dis -cdis all -dur 1 -end -desc "Poisoned: disadvantage on attacks and ability checks."
+!init effect <name> Prone dis -desc "Prone: melee attacks vs it have advantage, ranged have disadvantage; its attacks have disadvantage; half movement to stand."
+```
+
+Eel Hound bite hit: Avrae applies the grapple but not Restrained, so add the Restrained line by hand.
+
 Then paste the room's `!map` line, then the `!init madd` lines. Token sizes below are suggested from typical 5e/ToB sizes; confirm against your stat block if a creature should occupy more than one square. Large (`L`) is 2×2 from the listed square (the token's top-left). Huge (`H`) is 3×3 from the listed square.
 
 ---
