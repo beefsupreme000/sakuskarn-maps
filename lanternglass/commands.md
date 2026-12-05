@@ -72,7 +72,7 @@ Fallback: `!map -mapsize 18x14 -options c50 -mapbg https://raw.githubusercontent
 - **Sluice Wheel (interactable):** the pearl-crusted wheel immediately to the right of the gate, at **L2** (the wheel occupies about **K2:M3**). An action and a DC 14 Strength check closes the sluice and ends the current.
 
 **Trigger zones (check these squares):**
-- **Sluice Current:** any creature that **starts its turn in F5:M11** makes a DC 14 Str save. On a failure it moves 10 ft (2 squares) north toward **I2:J2**, and if that brings it to **row 2** it takes 2d6 bludgeoning. The Archelon on I4 is right where the current dumps people.
+- **Sluice Current:** the moment a creature **enters F5:M11** (first time on a turn), or if it starts its turn there, it makes a DC 14 Str save. On a failure it moves 10 ft (2 squares) north toward **I2:J2**, and if that brings it to **row 2** it takes 2d6 bludgeoning. The Archelon on I4 is right where the current dumps people.
 - **Sluice Wheel:** usable from any square touching **K2:M3** (that is, **J1:N4**). It takes an action and a DC 14 Str check to end the current.
 - **Glowflare (global):** at initiative 20, it affects everyone.
 
@@ -108,7 +108,7 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 - **Bilge Valve (interactable):** the bronze wheel immediately east of the hatch, at **K8**. An action and a DC 13 Strength check drains the pool.
 
 **Trigger zones (check these squares):**
-- **Rotted Deck:** any creature that **ends its turn in D7:S10** (the quarterdeck **P6:S9** counts) makes a DC 13 Dex save. On a failure it falls Prone into the pool, within 5 ft of the shark; move its token next to GiantShark.
+- **Rotted Deck:** the moment a creature **steps onto D7:S10** (first time on a turn; the quarterdeck **P6:S9** counts), or if it starts its turn there, it makes a DC 13 Dex save. On a failure it falls Prone into the pool, within 5 ft of the shark; move its token next to GiantShark.
 - **Bilge Valve:** usable from any square touching **K8** (that is, **J7:L9**). It takes an action and a DC 13 Str check to drain the pool.
 - **Glowflare (global):** at initiative 20, it affects everyone.
 
@@ -143,7 +143,7 @@ Fallback: `!map -mapsize 16x14 -options c50 -mapbg https://raw.githubusercontent
 - **Egg Clutch (interactable):** the cluster of translucent violet eggs on the upper-right ledge, centered on **N3** (the clutch covers about **L2:O5**). AC 11, 15 HP; destroying it ends Fry Swarm.
 
 **Trigger zones (check these squares):**
-- **Fry Swarm:** any creature that **starts its turn in G5:K10** makes a DC 14 Con save, taking 2d6 piercing on a failure. CoralDrake (I7) starts inside it, and WaterLeaper (F8) grapples people into it.
+- **Fry Swarm:** the moment a creature **enters G5:K10** (first time on a turn), or if it starts its turn there, it makes a DC 14 Con save, taking 2d6 piercing on a failure. CoralDrake (I7) starts inside it, and WaterLeaper (F8) grapples people into it.
 - **Egg Clutch:** at **L2:O5** (AC 11, 15 HP); hit it with melee from **K1:P6**, or with any ranged attack. Destroying it ends Fry Swarm.
 - **Glowflare (global):** at initiative 20, it affects everyone.
 
