@@ -17,6 +17,12 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 !init add 0 "Glowflare" -p 20 -desc "Init 20: each creature that can see makes a DC 15 Con save. Fail: 2d6 radiant and Blinded until end of its next turn. Eyes shut: auto-success but Blinded until start of its next turn. Reef monsters are immune and have advantage vs Blinded targets."
 ```
 
+**Moving to the next room (same combat):**
+1. `!tidy` as its own message, to clear dead monsters.
+2. The next room's `!map` line.
+3. One `!multiline` with the room's `!init madd` lines, then `!i reroll`, `!init opt DM -p 20` and `!init opt Glowflare -p 20`.
+4. A bare `!map`, then the room's starting-area line.
+
 **Condition effects (paste when a condition lands).** A bare condition name does nothing in Avrae, so add the arguments. Avrae attack automation can also miss riders, so after each monster attack check the stat block and add anything it skipped.
 
 ```
