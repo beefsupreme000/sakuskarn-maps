@@ -21,7 +21,7 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 1. `!tidy` as its own message, to clear dead monsters (if it fails, `!init remove <name>` for each).
 2. The next room's `!map` line.
 3. One `!multiline` with `!i reroll` first, then the room's `!init madd` lines, then `!init opt DM -p 20` and `!init opt Glowflare -p 20`.
-4. A bare `!map`, then the room's starting-area line.
+4. A bare `!map`, then the room's starting-area overlay and reposition line.
 
 **Condition effects (paste when a condition lands).** A bare condition name does nothing in Avrae, so add the arguments. Avrae attack automation can also miss riders, so after each monster attack check the stat block and add anything it skipped.
 
@@ -77,10 +77,14 @@ Then, as its own message:
 !map
 ```
 
-**Starting area:** post this after the `!map` so players move their own tokens:
+**Starting area (I12:L14, south shallows):** after the `!map`, draw it and tell players:
 
 ```
-**Starting area:** move your token anywhere in **I13:L14** (south shallows) with `!move <square>` (e.g. `!move I13`).
+!map -over line,20,15,g,i13,l13
+```
+
+```
+Reposition anywhere within the **green rectangle** with `!move <square>` (e.g. `!move I13`).
 ```
 
 ---
@@ -124,10 +128,14 @@ Then, as its own message:
 
 The Lorelei starts on the dry perch. The Archelon starts in the water at the sluice mouth, ready to bite whatever the current delivers.
 
-**Starting area:** post this after the `!map` so players move their own tokens:
+**Starting area (H12:K14, south rim, out of the silt pool):** after the `!map`, draw it and tell players:
 
 ```
-**Starting area:** move your token anywhere in **H12:K13** (south rim, out of the silt pool) with `!move <square>` (e.g. `!move H12`).
+!map -over line,20,15,g,h13,k13
+```
+
+```
+Reposition anywhere within the **green rectangle** with `!move <square>` (e.g. `!move H13`).
 ```
 
 ---
@@ -171,10 +179,14 @@ Then, as its own message:
 
 The hag starts on the quarterdeck. The shark starts in the south pool (a Huge token at **I12** covers **I12:K14**).
 
-**Starting area:** post this after the `!map` so players move their own tokens:
+**Starting area (F14:I16, southern coral shelf, off the rotted deck):** after the `!map`, draw it and tell players:
 
 ```
-**Starting area:** move your token anywhere in **F14:I15** (southern coral shelf, off the rotted deck) with `!move <square>` (e.g. `!move F14`).
+!map -over line,20,15,g,f15,i15
+```
+
+```
+Reposition anywhere within the **green rectangle** with `!move <square>` (e.g. `!move F15`).
 ```
 
 ---
@@ -217,10 +229,14 @@ Then, as its own message:
 
 The drake starts camouflaged in the center of the nursery pool (a Large token at **I7** covers **I7:J8**). The leaper starts on the western pool rim, ready to grapple targets into the swarm.
 
-**Starting area:** post this after the `!map` so players move their own tokens:
+**Starting area (G12:J14, southern shelves, out of the fry swarm):** after the `!map`, draw it and tell players:
 
 ```
-**Starting area:** move your token anywhere in **G12:J13** (southern shelves, out of the fry swarm) with `!move <square>` (e.g. `!move G12`).
+!map -over line,20,15,g,g13,j13
+```
+
+```
+Reposition anywhere within the **green rectangle** with `!move <square>` (e.g. `!move G13`).
 ```
 
 ---
@@ -272,8 +288,12 @@ Then, as its own message:
 
 Ssevarrun starts hidden in the water south of the spire (a Huge token at **I11** covers **I11:K13**). If your Dragon Eel stat block is Gargantuan, use `Size: G` and shift the origin to **I10**.
 
-**Starting area:** post this after the `!map` so players move their own tokens:
+**Starting area (D15:F17, southwest dry ledge, safe from the Surge):** after the `!map`, draw it and tell players:
 
 ```
-**Starting area:** move your token anywhere in **D15:F16** (southwest dry ledge, safe from the Surge) with `!move <square>` (e.g. `!move D15`).
+!map -over square,15,g,d15
+```
+
+```
+Reposition anywhere within the **green square** with `!move <square>` (e.g. `!move E16`).
 ```
