@@ -38,16 +38,16 @@ Fallback: `!map -mapsize 20x15 -options c50 -mapbg https://raw.githubusercontent
 
 **Trigger zones (check these squares):**
 - **Harpoon Lines:** fire the first time a non-monster moves into or across **row 8 between E8 and R8**. Every non-monster on the map then makes a DC 14 Dex save; on a failure it takes 2d8 piercing and is Restrained (escape DC 14 Str, or cut a line: AC 12, 5 HP). This fires once.
-- **Bell Winch:** usable from any square touching **B6:C7** (that is, **A5:D8**). It takes an action and a DC 12 Str check, and it disarms the trap or frees everyone Restrained. EelHound1 starts on D7 to block it.
+- **Bell Winch:** usable from any square touching **B6:C7** (that is, **A5:D8**). It takes an action and a DC 12 Str check, and it disarms the trap or frees everyone Restrained. 1EelHound starts on D7 to block it.
 - **Glowflare (global):** at initiative 20, it affects everyone; no squares involved.
 
-**Monsters:** Merrows wait just north of the bone line to harpoon-pull people across it, EelHound1 guards the Bell Winch, and EelHound2 lurks south of the line to flank.
+**Monsters:** Merrows wait just north of the bone line to harpoon-pull people across it, 1EelHound guards the Bell Winch, and 2EelHound lurks south of the line to flank.
 
 ```
-!init madd Merrow -name Merrow1 -note "Location: G6 | Size: L"
-!init madd Merrow -name Merrow2 -note "Location: O6 | Size: L"
-!init madd "Eel Hound" -name EelHound1 -note "Location: D7 | Size: M"
-!init madd "Eel Hound" -name EelHound2 -note "Location: Q9 | Size: M"
+!init madd Merrow -name 1Merrow -note "Location: G6 | Size: L"
+!init madd Merrow -name 2Merrow -note "Location: O6 | Size: L"
+!init madd "Eel Hound" -name 1EelHound -note "Location: D7 | Size: M"
+!init madd "Eel Hound" -name 2EelHound -note "Location: Q9 | Size: M"
 !map
 ```
 
