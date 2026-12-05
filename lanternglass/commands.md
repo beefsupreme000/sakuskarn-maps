@@ -11,6 +11,7 @@ OTFBM coordinates: column letters start at **A** on the left, row numbers start 
 Start initiative, attach the map to a `DM` combatant, and put the global effect on the tracker at initiative 20 (it stays for Rooms 1 to 4; the boss block swaps it out):
 
 ```
+!multiline
 !init begin
 !i add 0 DM -p 20
 !init add 0 "Glowflare" -p 20 -desc "Init 20: each creature that can see makes a DC 15 Con save. Fail: 2d6 radiant and Blinded until end of its next turn. Eyes shut: auto-success but Blinded until start of its next turn. Reef monsters are immune and have advantage vs Blinded targets."
@@ -44,10 +45,16 @@ Fallback: `!map -mapsize 20x15 -options c50 -mapbg https://raw.githubusercontent
 **Monsters:** Merrows wait just north of the bone line to harpoon-pull people across it, 1EelHound guards the Bell Winch, and 2EelHound lurks south of the line to flank.
 
 ```
+!multiline
 !init madd Merrow -name 1Merrow -note "Location: G6 | Size: L"
 !init madd Merrow -name 2Merrow -note "Location: O6 | Size: L"
 !init madd "Eel Hound" -name 1EelHound -note "Location: D7 | Size: M"
 !init madd "Eel Hound" -name 2EelHound -note "Location: Q9 | Size: M"
+```
+
+Then, as its own message:
+
+```
 !map
 ```
 
@@ -80,8 +87,14 @@ Fallback: `!map -mapsize 18x14 -options c50 -mapbg https://raw.githubusercontent
 **Monsters:**
 
 ```
+!multiline
 !init madd Lorelei -name Lorelei -note "Location: E4 | Size: M"
 !init madd Archelon -name Archelon -note "Location: I4 | Size: L"
+```
+
+Then, as its own message:
+
+```
 !map
 ```
 
@@ -116,8 +129,14 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 **Monsters:**
 
 ```
+!multiline
 !init madd "Sea Hag" -name SeaHag -note "Location: Q7 | Size: M"
 !init madd "Giant Shark" -name GiantShark -note "Location: I12 | Size: H"
+```
+
+Then, as its own message:
+
+```
 !map
 ```
 
@@ -151,8 +170,14 @@ Fallback: `!map -mapsize 16x14 -options c50 -mapbg https://raw.githubusercontent
 **Monsters:**
 
 ```
+!multiline
 !init madd "Coral Drake" -name CoralDrake -note "Location: I7 | Size: L"
 !init madd "Water Leaper" -name WaterLeaper -note "Location: F8 | Size: M"
+```
+
+Then, as its own message:
+
+```
 !map
 ```
 
@@ -193,9 +218,15 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 **Monster:**
 
 ```
+!multiline
 !init remove Glowflare
 !init add 0 "Stormglass Surge" -p 20 -desc "Init 20: each creature not on a dry ledge makes a DC 16 Dex save. Fail: 2d10 lightning and no reactions until end of its next turn. Destroy the Spire (K8:N12, AC 16, 50 HP) to end it."
 !init madd "Dragon Eel" -name Ssevarrun -note "Location: I11 | Size: H"
+```
+
+Then, as its own message:
+
+```
 !map
 ```
 
