@@ -220,8 +220,8 @@ Fallback: `!map -mapsize 16x14 -options c50 -mapbg https://raw.githubusercontent
 
 ```
 !multiline
-!init madd "Coral Drake" -name CoralDrake -note "Location: I7 | Size: L"
-!init madd "Water Leaper" -name WaterLeaper -note "Location: F8 | Size: M"
+!init madd "Coral Drake" -name CoralDrake -note "Location: I7 | Size: M"
+!init madd "Water Leaper" -name WaterLeaper -note "Location: F8 | Size: L"
 ```
 
 Then, as its own message:
@@ -230,7 +230,7 @@ Then, as its own message:
 !map
 ```
 
-The drake starts camouflaged in the center of the nursery pool (a Large token at **I7** covers **I7:J8**). The leaper starts on the western pool rim, ready to grapple targets into the swarm.
+The drake (Medium in ToB) starts camouflaged in the center of the nursery pool at **I7**. The Large leaper covers **F8:G9**. The leaper starts on the western pool rim, ready to grapple targets into the swarm.
 
 **Starting area (G12:J14, southern shelves, out of the fry swarm):** after the `!map`, draw it and tell players:
 
