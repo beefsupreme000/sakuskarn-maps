@@ -8,11 +8,12 @@ Primary flag is **`-bg`**. If the alias on your server does not accept `-bg`, tr
 
 OTFBM coordinates: column letters start at **A** on the left, row numbers start at **1** at the **top**. A1 is the top-left cell.
 
-Start initiative and attach the map to a `DM` / `Map` / `Lair` combatant before loading a room:
+Start initiative, attach the map to a `DM` combatant, and put the global effect on the tracker at initiative 20 (it stays for Rooms 1 to 4; the boss block swaps it out):
 
 ```
 !init begin
 !i add 0 DM -p 20
+!init add 0 "Glowflare" -p 20 -desc "Init 20: each creature that can see makes a DC 15 Con save. Fail: 2d6 radiant and Blinded until end of its next turn. Eyes shut: auto-success but Blinded until start of its next turn. Reef monsters are immune and have advantage vs Blinded targets."
 ```
 
 Then paste the room's `!map` line, then the `!init madd` lines. Token sizes below are suggested from typical 5e/ToB sizes; confirm against your stat block if a creature should occupy more than one square. Large (`L`) is 2×2 from the listed square (the token's top-left). Huge (`H`) is 3×3 from the listed square.
@@ -192,6 +193,8 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 **Monster:**
 
 ```
+!init remove Glowflare
+!init add 0 "Stormglass Surge" -p 20 -desc "Init 20: each creature not on a dry ledge makes a DC 16 Dex save. Fail: 2d10 lightning and no reactions until end of its next turn. Destroy the Spire (K8:N12, AC 16, 50 HP) to end it."
 !init madd "Dragon Eel" -name Ssevarrun -note "Location: I11 | Size: H"
 !map
 ```
