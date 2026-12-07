@@ -36,7 +36,7 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 !init effect <name> "In a Tunnel" -desc "Xorn tunnel: Prone at the bottom. Xorns attack it with advantage. Leave: 10 ft of movement + DC 14 Athletics."
 ```
 
-In the Tome of Beasts 1 (2023 Edition) stat blocks, a mithral dragon's Claw can leave a metallic shard in the wound: a non-construct, non-undead target that fails the Con save loses HP at the start of each of its turns (Adult: DC 19, 2d6; Young: DC 14, 1d6) until it receives magical healing or a creature uses an action for a DC 14 (Adult) or DC 12 (Young) Wisdom (Medicine) check. Shard Breath (Adult: 60-ft cone, DC 19 Con; Young: 30-ft cone, DC 14 Dex) leaves the area as difficult terrain for 1 minute (Adult: 2d6 slashing per 5 feet moved). Track the shard with an effect:
+In the Tome of Beasts 1 (2023 Edition) stat blocks, an Adult or Young mithral dragon's Claw can leave a metallic shard in the wound: a non-construct, non-undead target that fails the Con save loses HP at the start of each of its turns (Adult: DC 19, 2d6; Young: DC 14, 1d6) until it receives magical healing or a creature uses an action for a DC 14 (Adult) or DC 12 (Young) Wisdom (Medicine) check. Wyrmlings have no Claw, only a Bite. Shard Breath (Adult: 60-ft cone, DC 19 Con; Young: 30-ft cone, DC 14 Dex; Wyrmling: 15-ft cone, DC 11 Dex, 4d6) leaves the area as difficult terrain (Adult and Young: 1 minute, Adult also 2d6 slashing per 5 feet moved; Wyrmling: until the start of its next turn). Track the Adult or Young claw shard with an effect:
 
 ```
 !init effect <name> "Metal Shard" -desc "Claw shard: loses 2d6 HP (Adult claw) or 1d6 HP (Young claw) at the start of each of its turns. Ends on magical healing or a Wisdom (Medicine) check as an action (DC 14 Adult / DC 12 Young)."
@@ -385,7 +385,7 @@ Fallback: `!map -mapsize 26x22 -options c50 -mapbg https://raw.githubusercontent
 **Trigger zones (check these squares):**
 - **Shard Rain (replaces Mother's Roar):** at initiative 20, every non-dragon **not** under an overhang (**B3:D18** or **W3:Y18**) makes a DC 17 Dex save, taking 3d8 slashing on a failure.
   - *Read when triggered:* "The silver haze overhead thickens, then falls all at once in a hissing rain of razor-edged scales."
-- **Mother's Fury (once):** when Velsharra is first bloodied, her Shard Breath recharges and every Brood can use its reaction to move up to its speed.
+- **Mother's Fury (once):** when Velsharra is first bloodied, her Shard Breath recharges and every Young and every Wyrmling can use its reaction to move up to its speed.
   - *Read when triggered:* "Velsharra's scream shakes silver from the cliffs, and her children wheel toward her from every side."
 - **The Empty Hollow:** a creature carrying the egg that stands in **M5:N6** takes an action to set it down, and the fight ends at once (`!init end`). Velsharra never aims her Shard Breath or Wing Attack at the egg carrier.
   - *Read when triggered:* "The egg settles into the hollow with a soft chime. Velsharra goes still, lowers her head over it and begins to sing, and her children fold their wings."
@@ -398,12 +398,12 @@ Fallback: `!map -mapsize 26x22 -options c50 -mapbg https://raw.githubusercontent
 !init add 0 "Shard Rain" -p 20 -desc "Init 20: every non-dragon not under an overhang (B3:D18 or W3:Y18) makes a DC 17 Dex save. Fail: 3d8 slashing."
 !i reroll
 !init madd "Adult Mithral Dragon" -name Velsharra -note "Location: L9 | Size: H"
-!init madd "Young Mithral Dragon" -name Brood1 -group Brood -note "Location: G5 | Size: L"
-!init madd "Young Mithral Dragon" -name Brood2 -group Brood -note "Location: S5 | Size: L"
-!init madd "Young Mithral Dragon" -name Brood3 -group Brood -note "Location: F12 | Size: L"
-!init madd "Young Mithral Dragon" -name Brood4 -group Brood -note "Location: T12 | Size: L"
-!init madd "Young Mithral Dragon" -name Brood5 -group Brood -note "Location: H16 | Size: L"
-!init madd "Young Mithral Dragon" -name Brood6 -group Brood -note "Location: R16 | Size: L"
+!init madd "Young Mithral Dragon" -name Young1 -group Young -note "Location: G5 | Size: L"
+!init madd "Young Mithral Dragon" -name Young2 -group Young -note "Location: S5 | Size: L"
+!init madd "Mithral Dragon Wyrmling" -name Wyrmling1 -group Wyrmlings -note "Location: F12 | Size: M"
+!init madd "Mithral Dragon Wyrmling" -name Wyrmling2 -group Wyrmlings -note "Location: T12 | Size: M"
+!init madd "Mithral Dragon Wyrmling" -name Wyrmling3 -group Wyrmlings -note "Location: H16 | Size: M"
+!init madd "Mithral Dragon Wyrmling" -name Wyrmling4 -group Wyrmlings -note "Location: R16 | Size: M"
 !init opt DM -p 20
 !init opt "Shard Rain" -p 20
 ```
@@ -414,7 +414,7 @@ Then, as its own message:
 !map
 ```
 
-Velsharra starts in front of the nest (a Huge token at **L9** covers **L9:N11**), between the party and the hollow.
+Velsharra starts in front of the nest (a Huge token at **L9** covers **L9:N11**), between the party and the hollow. The two Young start on the nest flanks (Large tokens at **G5** and **S5**). The four Medium wyrmlings start at **F12**, **T12**, **H16** and **R16**, ready to dive on anyone under the overhangs.
 
 **Starting area (K19:P21, south rim):** after the `!map`, draw it and tell players:
 
