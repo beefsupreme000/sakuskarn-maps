@@ -400,10 +400,10 @@ Fallback: `!map -mapsize 26x22 -options c50 -mapbg https://raw.githubusercontent
 !init madd "Adult Mithral Dragon" -name Velsharra -note "Location: L9 | Size: H"
 !init madd "Young Mithral Dragon" -name Young1 -group Young -note "Location: G5 | Size: L"
 !init madd "Young Mithral Dragon" -name Young2 -group Young -note "Location: S5 | Size: L"
-!init madd "Mithral Dragon Wyrmling" -name Wyrmling1 -group Wyrmlings -note "Location: F12 | Size: M"
-!init madd "Mithral Dragon Wyrmling" -name Wyrmling2 -group Wyrmlings -note "Location: T12 | Size: M"
-!init madd "Mithral Dragon Wyrmling" -name Wyrmling3 -group Wyrmlings -note "Location: H16 | Size: M"
-!init madd "Mithral Dragon Wyrmling" -name Wyrmling4 -group Wyrmlings -note "Location: R16 | Size: M"
+!init madd "Young Mithral Dragon" -name Young3 -group Young -note "Location: F12 | Size: L"
+!init madd "Young Mithral Dragon" -name Young4 -group Young -note "Location: T12 | Size: L"
+!init madd "Mithral Dragon Wyrmling" -name Wyrmling1 -group Wyrmlings -note "Location: H16 | Size: M"
+!init madd "Mithral Dragon Wyrmling" -name Wyrmling2 -group Wyrmlings -note "Location: R16 | Size: M"
 !init opt DM -p 20
 !init opt "Shard Rain" -p 20
 ```
@@ -414,7 +414,7 @@ Then, as its own message:
 !map
 ```
 
-Velsharra starts in front of the nest (a Huge token at **L9** covers **L9:N11**), between the party and the hollow. The two Young start on the nest flanks (Large tokens at **G5** and **S5**). The four Medium wyrmlings start at **F12**, **T12**, **H16** and **R16**, ready to dive on anyone under the overhangs.
+Velsharra starts in front of the nest (a Huge token at **L9** covers **L9:N11**), between the party and the hollow. The four Young start as Large tokens: two on the nest flanks at **G5** (covers **G5:H6**) and **S5** (covers **S5:T6**), and two mid-field at **F12** (covers **F12:G13**) and **T12** (covers **T12:U13**), all clear of the nest, the overhangs, the boulders and Velsharra. The two Medium wyrmlings start at **H16** and **R16**, just north of the start zone, ready to dive on anyone under the overhangs.
 
 **Starting area (K19:P21, south rim):** after the `!map`, draw it and tell players:
 
