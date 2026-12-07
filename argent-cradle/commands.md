@@ -36,10 +36,10 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 !init effect <name> "In a Tunnel" -desc "Xorn tunnel: Prone at the bottom. Xorns attack it with advantage. Leave: 10 ft of movement + DC 14 Athletics."
 ```
 
-Mithral dragon claws and breath add **bleeding** (lost HP at the start of the target's turns). Track it with an effect:
+In the Tome of Beasts 1 (2023 Edition) stat blocks, a mithral dragon's Claw can leave a metallic shard in the wound: a non-construct, non-undead target that fails the Con save loses HP at the start of each of its turns (Adult: DC 19, 2d6; Young: DC 14, 1d6) until it receives magical healing or a creature uses an action for a DC 14 (Adult) or DC 12 (Young) Wisdom (Medicine) check. Shard Breath (Adult: 60-ft cone, DC 19 Con; Young: 30-ft cone, DC 14 Dex) leaves the area as difficult terrain for 1 minute (Adult: 2d6 slashing per 5 feet moved). Track the shard with an effect:
 
 ```
-!init effect <name> Bleeding -dur 6 -desc "Mithral bleed: loses the listed HP at the start of each of its turns. Magical healing ends it."
+!init effect <name> "Metal Shard" -desc "Claw shard: loses 2d6 HP (Adult claw) or 1d6 HP (Young claw) at the start of each of its turns. Ends on magical healing or a Wisdom (Medicine) check as an action (DC 14 Adult / DC 12 Young)."
 ```
 
 ---
@@ -385,9 +385,9 @@ Fallback: `!map -mapsize 26x22 -options c50 -mapbg https://raw.githubusercontent
 **Trigger zones (check these squares):**
 - **Shard Rain (replaces Mother's Roar):** at initiative 20, every non-dragon **not** under an overhang (**B3:D18** or **W3:Y18**) makes a DC 17 Dex save, taking 3d8 slashing on a failure.
   - *Read when triggered:* "The silver haze overhead thickens, then falls all at once in a hissing rain of razor-edged scales."
-- **Mother's Fury (once):** when Velsharra is first bloodied, her Breath Weapon recharges and every Brood can use its reaction to move up to its speed.
+- **Mother's Fury (once):** when Velsharra is first bloodied, her Shard Breath recharges and every Brood can use its reaction to move up to its speed.
   - *Read when triggered:* "Velsharra's scream shakes silver from the cliffs, and her children wheel toward her from every side."
-- **The Empty Hollow:** a creature carrying the egg that stands in **M5:N6** takes an action to set it down, and the fight ends at once (`!init end`). Velsharra never aims her Breath Weapon or Wing Attack at the egg carrier.
+- **The Empty Hollow:** a creature carrying the egg that stands in **M5:N6** takes an action to set it down, and the fight ends at once (`!init end`). Velsharra never aims her Shard Breath or Wing Attack at the egg carrier.
   - *Read when triggered:* "The egg settles into the hollow with a soft chime. Velsharra goes still, lowers her head over it and begins to sing, and her children fold their wings."
 
 **Monster:**
