@@ -117,19 +117,19 @@ Reposition anywhere within the **green rectangle** with `!move <square>` (e.g. `
 ## Room 2 — The Quarry Pens
 
 **Grid:** 20×16 (A–T, rows 1–16)  
-**Image:** `r2-quarry-pens.jpg` (1000×800 px)
+**Image:** `r2-quarry-pens-v2.jpg` (1000×800 px)
 
 ```
-!map -mapsize 20x16 -options c50 -bg https://raw.githubusercontent.com/beefsupreme000/sakuskarn-maps/main/gilded-hunt/r2-quarry-pens.jpg
+!map -mapsize 20x16 -options c50 -bg https://raw.githubusercontent.com/beefsupreme000/sakuskarn-maps/main/gilded-hunt/r2-quarry-pens-v2.jpg
 ```
 
-Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent.com/beefsupreme000/sakuskarn-maps/main/gilded-hunt/r2-quarry-pens.jpg`
+Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent.com/beefsupreme000/sakuskarn-maps/main/gilded-hunt/r2-quarry-pens-v2.jpg`
 
 **Terrain (for the DM):**
 - **Ancient oak trunk (impassable):** **I2:L5**.
 - **Hanging cages:** **G3** (Doppel1), **N3** (Wenna Pike, the real prisoner), **M6** (Doppel2). They hang 10 ft up; a creature can drop from one as part of its move.
 - **Gilt card (clue):** nailed to the oak at **J6**.
-- **Snare Field (gold outline, rope loops):** **F8:O12**.
+- **Snare Field (hidden, not drawn on the map):** **F8:O12**.
 - **Snare Winch (interactable):** **C9**, its line running east into the field.
 - **Dense forest:** the canopy border (column **A**, row **1**, column **T**, and the south corners) is impassable.
 
