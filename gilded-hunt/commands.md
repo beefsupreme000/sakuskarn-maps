@@ -81,17 +81,17 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 - **Gilded Mark (global):** at initiative 20.
   - *Read when triggered:* "A hunting horn sounds somewhere in the trees, and golden eyes open in the leaves, all of them looking at one of you."
 
-**Monsters:** Weretiger1 waits beside the pin; Weretiger2 is on the east side among the stumps. The Sabers spread across the clearing, one at the lane's east edge.
+**Monsters:** 1Weretiger waits beside the pin; 2Weretiger is on the east side among the stumps. The Sabers spread across the clearing, one at the lane's east edge.
 
 ```
 !multiline
-!init madd "Weretiger" -name Weretiger1 -group Weretigers -note "Location: J2 | Size: M"
-!init madd "Weretiger" -name Weretiger2 -group Weretigers -note "Location: Q4 | Size: M"
-!init madd "Saber-Toothed Tiger" -name Saber1 -group Sabers -note "Location: H7 | Size: L"
-!init madd "Saber-Toothed Tiger" -name Saber2 -group Sabers -note "Location: L6 | Size: L"
-!init madd "Saber-Toothed Tiger" -name Saber3 -group Sabers -note "Location: O9 | Size: L"
-!init madd "Saber-Toothed Tiger" -name Saber4 -group Sabers -note "Location: R11 | Size: L"
-!init madd "Saber-Toothed Tiger" -name Saber5 -group Sabers -note "Location: J12 | Size: L"
+!init madd "Weretiger" -name 1Weretiger -group Weretigers -note "Location: J2 | Size: M"
+!init madd "Weretiger" -name 2Weretiger -group Weretigers -note "Location: Q4 | Size: M"
+!init madd "Saber-Toothed Tiger" -name 1Saber -group Sabers -note "Location: H7 | Size: L"
+!init madd "Saber-Toothed Tiger" -name 2Saber -group Sabers -note "Location: L6 | Size: L"
+!init madd "Saber-Toothed Tiger" -name 3Saber -group Sabers -note "Location: O9 | Size: L"
+!init madd "Saber-Toothed Tiger" -name 4Saber -group Sabers -note "Location: R11 | Size: L"
+!init madd "Saber-Toothed Tiger" -name 5Saber -group Sabers -note "Location: J12 | Size: L"
 ```
 
 Weretigers start Medium in human form; on their first turn they Shape-Shift to hybrid form (Large, 2×2), so treat their tokens as Large from then on.
@@ -145,12 +145,12 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 ```
 !multiline
 !i reroll
-!init madd "Doppelganger" -name Doppel1 -group Doppelgangers -note "Location: G3 | Size: M"
-!init madd "Doppelganger" -name Doppel2 -group Doppelgangers -note "Location: M6 | Size: M"
-!init madd "Displacer Beast" -name Displacer1 -group Displacers -note "Location: C3 | Size: L"
-!init madd "Displacer Beast" -name Displacer2 -group Displacers -note "Location: Q4 | Size: L"
-!init madd "Displacer Beast" -name Displacer3 -group Displacers -note "Location: C12 | Size: L"
-!init madd "Displacer Beast" -name Displacer4 -group Displacers -note "Location: Q12 | Size: L"
+!init madd "Doppelganger" -name 1Doppel -group Doppelgangers -note "Location: G3 | Size: M"
+!init madd "Doppelganger" -name 2Doppel -group Doppelgangers -note "Location: M6 | Size: M"
+!init madd "Displacer Beast" -name 1Displacer -group Displacers -note "Location: C3 | Size: L"
+!init madd "Displacer Beast" -name 2Displacer -group Displacers -note "Location: Q4 | Size: L"
+!init madd "Displacer Beast" -name 3Displacer -group Displacers -note "Location: C12 | Size: L"
+!init madd "Displacer Beast" -name 4Displacer -group Displacers -note "Location: Q12 | Size: L"
 !init opt DM -p 20
 !init opt "Gilded Mark" -p 20
 ```
@@ -202,18 +202,18 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 ```
 !multiline
 !i reroll
-!init madd "Hell Hound" -name Hound1 -group HellHounds -note "Location: C5 | Size: M"
-!init madd "Hell Hound" -name Hound2 -group HellHounds -note "Location: E8 | Size: M"
-!init madd "Hell Hound" -name Hound3 -group HellHounds -note "Location: T5 | Size: M"
-!init madd "Hell Hound" -name Hound4 -group HellHounds -note "Location: V8 | Size: M"
-!init madd "Hell Hound" -name Hound5 -group HellHounds -note "Location: J11 | Size: M"
-!init madd "Hell Hound" -name Hound6 -group HellHounds -note "Location: L10 | Size: M"
-!init madd "Hell Hound" -name Hound7 -group HellHounds -note "Location: N11 | Size: M"
-!init madd "Hell Hound" -name Hound8 -group HellHounds -note "Location: O12 | Size: M"
-!init madd "Dire Wolf" -name DireWolf1 -group DireWolves -note "Location: H6 | Size: L"
-!init madd "Dire Wolf" -name DireWolf2 -group DireWolves -note "Location: Q6 | Size: L"
-!init madd "Dire Wolf" -name DireWolf3 -group DireWolves -note "Location: V15 | Size: L"
-!init madd "Dire Wolf" -name DireWolf4 -group DireWolves -note "Location: G14 | Size: L"
+!init madd "Hell Hound" -name 1Hound -group HellHounds -note "Location: C5 | Size: M"
+!init madd "Hell Hound" -name 2Hound -group HellHounds -note "Location: E8 | Size: M"
+!init madd "Hell Hound" -name 3Hound -group HellHounds -note "Location: T5 | Size: M"
+!init madd "Hell Hound" -name 4Hound -group HellHounds -note "Location: V8 | Size: M"
+!init madd "Hell Hound" -name 5Hound -group HellHounds -note "Location: J11 | Size: M"
+!init madd "Hell Hound" -name 6Hound -group HellHounds -note "Location: L10 | Size: M"
+!init madd "Hell Hound" -name 7Hound -group HellHounds -note "Location: N11 | Size: M"
+!init madd "Hell Hound" -name 8Hound -group HellHounds -note "Location: O12 | Size: M"
+!init madd "Dire Wolf" -name 1DireWolf -group DireWolves -note "Location: H6 | Size: L"
+!init madd "Dire Wolf" -name 2DireWolf -group DireWolves -note "Location: Q6 | Size: L"
+!init madd "Dire Wolf" -name 3DireWolf -group DireWolves -note "Location: V15 | Size: L"
+!init madd "Dire Wolf" -name 4DireWolf -group DireWolves -note "Location: G14 | Size: L"
 !init opt DM -p 20
 !init opt "Gilded Mark" -p 20
 ```
@@ -271,9 +271,9 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 !init add 0 "Gilded Cage" -p 0 -hp 30 -ac 15 -desc "Object at L9. Immune poison and psychic. Or action + DC 15 Athletics / thieves' tools DC 15 Dex. Opening it: Vashkar loses Greater Magic Resistance, Fly, Invisibility, Plane Shift and Fiendish Restoration."
 !i reroll
 !init madd Rakshasa -name Vashkar -note "Location: K7 | Size: M"
-!init madd Panther -name Panther1 -group Panthers -note "Location: J4 | Size: M (in the oak)"
-!init madd Panther -name Panther2 -group Panthers -note "Location: O4 | Size: M (in the oak)"
-!init madd Panther -name Panther3 -group Panthers -note "Location: M11 | Size: M"
+!init madd Panther -name 1Panther -group Panthers -note "Location: J4 | Size: M (in the oak)"
+!init madd Panther -name 2Panther -group Panthers -note "Location: O4 | Size: M (in the oak)"
+!init madd Panther -name 3Panther -group Panthers -note "Location: M11 | Size: M"
 !init opt DM -p 20
 !init opt "Last Hunt" -p 20
 ```
