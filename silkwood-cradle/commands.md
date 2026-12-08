@@ -36,7 +36,7 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 3. One `!multiline` with `!i reroll` first, then the room's `!init madd` lines, then `!init opt DM -p 20` and `!init opt "Thrumming Silk" -p 20`.
 4. A bare `!map`, then the room's starting-area overlay and reposition line.
 
-**Condition effects (paste when a condition lands).** Avrae attack automation can miss riders, so after each monster attack check the stat block (Shambling Mound pull and Engulf, Ettercap Poisoned and Web Strand, Giant Spider Web, Phase Spider paralysis at 0 HP).
+**Condition effects (paste when a condition lands).** Avrae attack automation can miss riders, so after each monster attack check the stat block (Shambling Mound pull and Engulf, Ettercap Poisoned and Web Strand, Giant Spider Web, Memory Web Ensnare and Drain Memories).
 
 ```
 !init effect <name> Prone dis -desc "Prone (Thrumming Silk, Hidden Pit): melee attacks vs it have advantage, ranged have disadvantage; its attacks have disadvantage; half movement to stand."
@@ -266,7 +266,7 @@ Reposition anywhere within the **green rectangle** with `!move <square>` (e.g. `
 Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent.com/beefsupreme000/sakuskarn-maps/main/silkwood-cradle/boss-cradle.jpg`
 
 **Terrain (for the DM):**
-- **Dead Oak (impassable, climbable by Vaelith and Phase Spiders):** **K2:N5**.
+- **Dead Oak (impassable, climbable by Vaelith and Memory Webs):** **K2:N5**.
 - **Silk Bowl (outlined white):** **G7:R15**.
 - **Brood Sac (objective):** **L10:M11**.
 - **Cocoons with living woodcutters:** **C4**, **E15**, **T5**, **V14** (an action from an adjacent square cuts one free).
@@ -290,10 +290,10 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 !init add 0 "Brood Sac" -p 0 -hp 40 -ac 12 -desc "Object at L10:M11. Vulnerable to fire; immune to poison and psychic. While it stands, Vaelith regains 10 HP at the start of each of her turns."
 !i reroll
 !init madd Drider -name Vaelith -note "Location: L6 | Size: L"
-!init madd "Phase Spider" -name 1Phase -group PhaseSpiders -note "Location: H8 | Size: L"
-!init madd "Phase Spider" -name 2Phase -group PhaseSpiders -note "Location: Q8 | Size: L"
-!init madd "Phase Spider" -name 3Phase -group PhaseSpiders -note "Location: H13 | Size: L"
-!init madd "Phase Spider" -name 4Phase -group PhaseSpiders -note "Location: Q13 | Size: L"
+!init madd "Memory Web" -name 1MemWeb -group MemoryWebs -note "Location: H8 | Size: L"
+!init madd "Memory Web" -name 2MemWeb -group MemoryWebs -note "Location: Q8 | Size: L"
+!init madd "Memory Web" -name 3MemWeb -group MemoryWebs -note "Location: H13 | Size: L"
+!init madd "Memory Web" -name 4MemWeb -group MemoryWebs -note "Location: Q13 | Size: L"
 !init opt DM -p 20
 !init opt "Brood Pulse" -p 20
 ```
