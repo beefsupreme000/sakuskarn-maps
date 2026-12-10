@@ -40,11 +40,11 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 3. One `!multiline` with `!i reroll` first, then the room's `!init madd` lines, then `!init opt DM -p 20` and `!init opt "Whispering Lanterns" -p 20`.
 4. A bare `!map`, then the room's starting-area overlay and reposition line.
 
-**Condition effects (paste when a condition lands).** Avrae attack automation can miss riders, so after each monster attack check the stat block (Hobgoblin Captain Aura of Authority, Giant Boar charge and Prone, Bugbear grapples, Worg Advantage rider, Lamia Corrupting Touch curse).
+**Condition effects (paste when a condition lands).** Avrae attack automation can miss riders, so after each monster attack check the stat block (Boar charge and Prone, Bugbear Warrior Grab, Worg Advantage rider, Lamia Corrupting Touch curse).
 
 ```
-!init effect <name> Prone dis -desc "Prone (gully, bridge, wallow, Giant Boar charge): melee attacks vs it have advantage, ranged have disadvantage; its attacks have disadvantage; half movement to stand."
-!init effect <name> Grappled -desc "Grappled by a Bugbear (escape DC 12 Warrior / 13 Stalker): Speed 0; the bugbear can drag it at no extra cost (Abduct)."
+!init effect <name> Prone dis -desc "Prone (gully, bridge, wallow, Boar charge): melee attacks vs it have advantage, ranged have disadvantage; its attacks have disadvantage; half movement to stand."
+!init effect <name> Grappled -desc "Grappled by a Bugbear Warrior's Grab (escape DC 12): Speed 0."
 !init effect <name> Poisoned dis -cdis all -dur 1 -desc "Poisoned (Lantern Smoke): disadvantage on attack rolls and ability checks until the start of its next turn."
 !init effect <name> "Corrupting Touch" -desc "Lamia curse: Charmed and Poisoned for 1 hour (Poisoned: disadvantage on attacks and checks). No charm or poison while the Lady's Lamp is lit."
 !init effect <name> "Worg Mark" -dur 1 -desc "Worg bite: the next attack roll against it before the Worg's next turn has Advantage."
@@ -64,7 +64,7 @@ Start initiative, attach the map to a `DM` combatant, and put the global effect 
 Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent.com/beefsupreme000/sakuskarn-maps/main/unlit-lanterns/r1-toll-gate.jpg`
 
 **Terrain (for the DM):**
-- **Barricade (impassable, half cover for the Hexers on top):** **B3:S3**; the closed gate is **J3:K3**.
+- **Barricade (impassable, half cover for the Goblin Bosses on top):** **B3:S3**; the closed gate is **J3:K3**.
 - **Gully:** **B9:S10**, the dark trench across the road.
 - **Log Bridge (interactable):** **J9:K10**.
 - **Toll board (clue):** **G4**. **Toll box with ledger (clue):** **N4**.
@@ -72,22 +72,22 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 - **Dense forest:** columns **A** and **T**.
 
 **Trigger zones (check these squares):**
-- **Gully:** a creature that enters **B9:S10** for the first time on a turn makes a DC 12 Dex save (`!i os <name> dex -dc 12`). Fail: Prone at the bottom. Climbing out costs 10 extra ft. Ogres are immune.
+- **Gully:** a creature that enters **B9:S10** for the first time on a turn makes a DC 12 Dex save (`!i os <name> dex -dc 12`). Fail: Prone at the bottom. Climbing out costs 10 extra ft. Ogrillon Ogres are immune.
   - *Read when triggered:* "The muddy lip gives way, and you slide to the bottom of the gully."
 - **Log Bridge:** crossing it is normal terrain. From any square touching **J9:K10**, a creature can use an action + DC 13 Str (Athletics) to tip it. Each creature on it makes a DC 12 Dex save: 2d6 bludgeoning and Prone in the gully, half damage on a success. The bridge is gone afterward.
-  - *Read when triggered:* "The ogre heaves, the planks roll, and the bridge pitches into the gully."
+  - *Read when triggered:* "The ogrillon heaves, the planks roll, and the bridge pitches into the gully."
 - **Whispering Lanterns (global):** at initiative 20.
   - *Read when triggered:* "One of the dark lanterns sways, and a voice you buried years ago says your name."
 
-**Monsters:** the Hexers sit on the barricade; two Ogres wait north of the gully and one lurks south of it.
+**Monsters:** the Goblin Bosses sit on the barricade; two Ogrillon Ogres wait north of the gully and one lurks south of it.
 
 ```
 !multiline
-!init madd "Goblin Hexer" -name 1Hexer -group Hexers -note "Location: H3 | Size: S (on barricade)"
-!init madd "Goblin Hexer" -name 2Hexer -group Hexers -note "Location: M3 | Size: S (on barricade)"
-!init madd Ogre -name 1Ogre -group Ogres -note "Location: F5 | Size: L"
-!init madd Ogre -name 2Ogre -group Ogres -note "Location: N5 | Size: L"
-!init madd Ogre -name 3Ogre -group Ogres -note "Location: P12 | Size: L"
+!init madd "Goblin Boss" -name 1Boss -group Bosses -note "Location: H3 | Size: S (on barricade)"
+!init madd "Goblin Boss" -name 2Boss -group Bosses -note "Location: M3 | Size: S (on barricade)"
+!init madd "Ogrillon Ogre" -name 1Ogrillon -group Ogrillons -note "Location: F5 | Size: L"
+!init madd "Ogrillon Ogre" -name 2Ogrillon -group Ogrillons -note "Location: N5 | Size: L"
+!init madd "Ogrillon Ogre" -name 3Ogrillon -group Ogrillons -note "Location: P12 | Size: L"
 ```
 
 Then, as its own message:
@@ -127,27 +127,25 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 - **Dense forest:** columns **A** and **T**, and row **1**.
 
 **Trigger zones (check these squares):**
-- **Wallow:** a creature that enters **F9:N13** for the first time on a turn makes a DC 12 Dex save (`!i os <name> dex -dc 12`). Fail: Prone. Giant Boars are immune.
+- **Wallow:** a creature that enters **F9:N13** for the first time on a turn makes a DC 12 Dex save (`!i os <name> dex -dc 12`). Fail: Prone. Boars are immune.
   - *Read when triggered:* "Your feet shoot out from under you, and you land on your back in the mud."
 - **Sluice Board:** from any square touching **S11**, action + DC 12 Str (Athletics). The wallow drains and becomes normal terrain for the rest of the fight.
   - *Read when triggered:* "The board lifts, and the wallow gurgles away down the ditch."
 - **Whispering Lanterns (global):** at initiative 20.
 
-**Monsters:** the Captains stand at the wallow's north edge; the Boars start in the pen.
+**Monsters:** the Bugbear Warriors stand at the wallow's north edge; the Boars start in the pen.
 
 ```
 !multiline
 !i reroll
-!init madd "Hobgoblin Captain" -name 1Captain -group Captains -note "Location: H8 | Size: M"
-!init madd "Hobgoblin Captain" -name 2Captain -group Captains -note "Location: K8 | Size: M"
-!init madd "Giant Boar" -name 1Boar -group Boars -note "Location: P3 | Size: L"
-!init madd "Giant Boar" -name 2Boar -group Boars -note "Location: R3 | Size: L"
-!init madd "Giant Boar" -name 3Boar -group Boars -note "Location: P5 | Size: L"
+!init madd "Bugbear Warrior" -name 1Bugbear -group Bugbears -note "Location: H8 | Size: M"
+!init madd "Bugbear Warrior" -name 2Bugbear -group Bugbears -note "Location: K8 | Size: M"
+!init madd Boar -name 1Boar -group Boars -note "Location: P3 | Size: M"
+!init madd Boar -name 2Boar -group Boars -note "Location: R3 | Size: M"
+!init madd Boar -name 3Boar -group Boars -note "Location: P5 | Size: M"
 !init opt DM -p 20
 !init opt "Whispering Lanterns" -p 20
 ```
-
-Aura of Authority: allies within 10 ft (2 squares) of a Captain have Advantage on attack rolls and saves. Roll those attacks with `adv`.
 
 Then, as its own message:
 
@@ -188,27 +186,27 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 - **Dense forest:** columns **A** and **X**, and row **1** except the stair.
 
 **Trigger zones (check these squares):**
-- **Lantern Smoke:** Heavily Obscured. A creature that starts its turn in **I7:P12** makes a DC 12 Con save (`!i os <name> con -dc 12`). Fail: Poisoned until the start of its next turn. Bugbears and Worgs are immune.
+- **Lantern Smoke:** Heavily Obscured. A creature that starts its turn in **I7:P12** makes a DC 12 Con save (`!i os <name> con -dc 12`). Fail: Poisoned until the start of its next turn. Ogres, Hobgoblin Warriors and Worgs are immune.
   - *Read when triggered:* "Burning paper and lamp oil fill your lungs, and your eyes stream."
 - **Cistern:** from any square touching **L3**, action + DC 13 Str (Athletics). The bonfire goes out and the smoke clears at the end of that turn.
   - *Read when triggered:* "The cistern tips, water roars down the slope, and the bonfire dies in a hiss of steam."
 - **Whispering Lanterns (global):** at initiative 20.
 
-**Monsters:** Stalkers wait in the smoke; Warriors and Worgs ring the camp.
+**Monsters:** the Ogres wait in the smoke; Hobgoblin Warriors and Worgs ring the camp.
 
 ```
 !multiline
 !i reroll
-!init madd "Bugbear Stalker" -name 1Stalker -group Stalkers -note "Location: J8 | Size: M (in smoke)"
-!init madd "Bugbear Stalker" -name 2Stalker -group Stalkers -note "Location: O8 | Size: M (in smoke)"
-!init madd "Bugbear Stalker" -name 3Stalker -group Stalkers -note "Location: J11 | Size: M (in smoke)"
-!init madd "Bugbear Stalker" -name 4Stalker -group Stalkers -note "Location: O11 | Size: M (in smoke)"
-!init madd "Bugbear Warrior" -name 1Bugbear -group Bugbears -note "Location: D8 | Size: M"
-!init madd "Bugbear Warrior" -name 2Bugbear -group Bugbears -note "Location: F11 | Size: M"
-!init madd "Bugbear Warrior" -name 3Bugbear -group Bugbears -note "Location: S8 | Size: M"
-!init madd "Bugbear Warrior" -name 4Bugbear -group Bugbears -note "Location: U11 | Size: M"
-!init madd "Bugbear Warrior" -name 5Bugbear -group Bugbears -note "Location: H4 | Size: M"
-!init madd "Bugbear Warrior" -name 6Bugbear -group Bugbears -note "Location: Q4 | Size: M"
+!init madd Ogre -name 1Ogre -group Ogres -note "Location: J8 | Size: L (in smoke)"
+!init madd Ogre -name 2Ogre -group Ogres -note "Location: O8 | Size: L (in smoke)"
+!init madd Ogre -name 3Ogre -group Ogres -note "Location: J11 | Size: L (in smoke)"
+!init madd Ogre -name 4Ogre -group Ogres -note "Location: O11 | Size: L (in smoke)"
+!init madd "Hobgoblin Warrior" -name 1Hobgoblin -group Hobgoblins -note "Location: D8 | Size: M"
+!init madd "Hobgoblin Warrior" -name 2Hobgoblin -group Hobgoblins -note "Location: F11 | Size: M"
+!init madd "Hobgoblin Warrior" -name 3Hobgoblin -group Hobgoblins -note "Location: S8 | Size: M"
+!init madd "Hobgoblin Warrior" -name 4Hobgoblin -group Hobgoblins -note "Location: U11 | Size: M"
+!init madd "Hobgoblin Warrior" -name 5Hobgoblin -group Hobgoblins -note "Location: H4 | Size: M"
+!init madd "Hobgoblin Warrior" -name 6Hobgoblin -group Hobgoblins -note "Location: Q4 | Size: M"
 !init madd Worg -name 1Worg -group Worgs -note "Location: B16 | Size: L"
 !init madd Worg -name 2Worg -group Worgs -note "Location: V16 | Size: L"
 !init madd Worg -name 3Worg -group Worgs -note "Location: E2 | Size: L"
