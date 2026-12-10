@@ -251,7 +251,7 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
   - *Read when triggered:* "The dark between the lanterns leans in, and it is hungry."
 - **Thousand Lanterns (once):** when the Keeper first drops to **48 HP or fewer** (from 97), each creature within 20 ft (4 squares) of him makes a DC 13 Dex save: 3d6 fire, half on a success. Its *Disguise Self* ends, revealing its true form.
   - *Read when triggered:* "Every lantern in the shrine flares blue at once. The old monk's face splits, and a lion-bodied fiend with a woman's torso and a cruel smile unfolds out of it."
-- **The Lady's Lamp:** from any square touching **L3**, an action with fire (torch, the tinderbox from **O2**, or a fire spell) or with a DC 13 Wis (Religion) check lights it. Lit: Bright Light 30 ft; the Keeper's *Disguise Self* ends, and the Keeper's Corrupting Touch can't charm or poison. A Hobgoblin Warrior adjacent to the Lamp can snuff it as an action (it can be relit).
+- **The Lady's Lamp:** from any square touching **L3**, an action with fire (torch, the tinderbox from **O2**, or a fire spell) or with a DC 13 Wis (Religion) check lights it. Lit: Bright Light 30 ft; the Keeper's *Disguise Self* ends, and the Keeper's Corrupting Touch can't charm or poison. A Hobgoblin Captain or the Poltergeist adjacent to the Lamp can snuff it as an action (it can be relit).
   - *Read when triggered:* "Gold light pours from the lamp and races up the walls, and every shadow in the shrine flinches."
 
 **Monsters:** the Keeper is disguised as Brother Osric, so his token uses the neutral label **Keeper**.
@@ -260,14 +260,12 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 !multiline
 !init remove "Whispering Lanterns"
 !init add 0 "Hungry Dark" -p 20 -desc "Init 20: each PC outside the Lady's Lamp's light (everyone until it's lit; once lit, beyond 30 ft of L3) makes a DC 13 Wis save. Fail: 2d6 psychic and Disadvantage on its next attack roll."
-!init add 0 "Ladys Lamp" -p 0 -desc "Objective at L3. Action with fire, or DC 13 Religion, lights it: 30 ft Bright Light; the Keeper's Disguise Self ends, and its Corrupting Touch can't charm or poison. An adjacent Hobgoblin Warrior can snuff it as an action."
+!init add 0 "Ladys Lamp" -p 0 -desc "Objective at L3. Action with fire, or DC 13 Religion, lights it: 30 ft Bright Light; the Keeper's Disguise Self ends, and its Corrupting Touch can't charm or poison. An adjacent Hobgoblin Captain or the Poltergeist can snuff it as an action."
 !i reroll
 !init madd Lamia -name Keeper -note "Location: L5 | Size: L (disguised as Brother Osric)"
-!init madd "Hobgoblin Warrior" -name 1Hobgoblin -group Hobgoblins -note "Location: H6 | Size: M"
-!init madd "Hobgoblin Warrior" -name 2Hobgoblin -group Hobgoblins -note "Location: P6 | Size: M"
-!init madd "Hobgoblin Warrior" -name 3Hobgoblin -group Hobgoblins -note "Location: C9 | Size: M"
-!init madd "Hobgoblin Warrior" -name 4Hobgoblin -group Hobgoblins -note "Location: U9 | Size: M"
-!init madd "Hobgoblin Warrior" -name 5Hobgoblin -group Hobgoblins -note "Location: K12 | Size: M"
+!init madd "Hobgoblin Captain" -name 1Captain -group Captains -note "Location: H6 | Size: M"
+!init madd "Hobgoblin Captain" -name 2Captain -group Captains -note "Location: P6 | Size: M"
+!init madd Poltergeist -name Poltergeist -note "Location: K12 | Size: M"
 !init opt DM -p 20
 !init opt "Hungry Dark" -p 20
 ```
