@@ -259,7 +259,7 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 - **Hungry Dark (replaces Whispering Lanterns):** at initiative 20, each player character outside the Lamp's light (until it's lit, that's everyone; once lit, anyone more than 30 ft / 6 squares from **L3**) makes a DC 13 Wis save (`!i os <name> wis -dc 13`). Fail: 2d6 psychic and Disadvantage on its next attack roll.
   - *Read when triggered:* "The dark between the lanterns leans in, and it is hungry."
 - **Thousand Lanterns (once):** when the Keeper first drops to **48 HP or fewer** (from 97), each creature within 20 ft (4 squares) of him makes a DC 13 Dex save: 3d6 fire, half on a success. Its *Disguise Self* ends, revealing its true form.
-  - *Read when triggered:* "Every lantern in the shrine flares blue at once. The old monk's face splits, and something tall and blue-skinned with tusks unfolds out of it."
+  - *Read when triggered:* "Every lantern in the shrine flares blue at once. The old monk's face splits, and a lion-bodied fiend with a woman's torso and a cruel smile unfolds out of it."
 - **The Lady's Lamp:** from any square touching **L3**, an action with fire (torch, the tinderbox from **O2**, or a fire spell) or with a DC 13 Wis (Religion) check lights it. Lit: Bright Light 30 ft; the Keeper's *Disguise Self* ends, and the Keeper's Corrupting Touch can't charm or poison. A Hobgoblin War Mage adjacent to the Lamp can snuff it as an action (it can be relit).
   - *Read when triggered:* "Gold light pours from the lamp and races up the walls, and every shadow in the shrine flinches."
 
