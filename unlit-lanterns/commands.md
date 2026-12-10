@@ -79,7 +79,7 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 - **Whispering Lanterns (global):** at initiative 20.
   - *Read when triggered:* "One of the dark lanterns sways, and a voice you buried years ago says your name."
 
-**Monsters:** the Goblin Bosses sit on the barricade; two Ogrillon Ogres wait north of the gully and one lurks south of it.
+**Monsters:** the Goblin Bosses sit on the barricade; four Ogrillon Ogres wait north of the gully and two lurk south of it.
 
 ```
 !multiline
@@ -88,6 +88,11 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
 !init madd "Ogrillon Ogre" -name 1Ogrillon -group Ogrillons -note "Location: F5 | Size: L"
 !init madd "Ogrillon Ogre" -name 2Ogrillon -group Ogrillons -note "Location: N5 | Size: L"
 !init madd "Ogrillon Ogre" -name 3Ogrillon -group Ogrillons -note "Location: P12 | Size: L"
+!init madd "Goblin Boss" -name 3Boss -group Bosses -note "Location: D3 | Size: S (on barricade)"
+!init madd "Goblin Boss" -name 4Boss -group Bosses -note "Location: Q3 | Size: S (on barricade)"
+!init madd "Ogrillon Ogre" -name 4Ogrillon -group Ogrillons -note "Location: D6 | Size: L"
+!init madd "Ogrillon Ogre" -name 5Ogrillon -group Ogrillons -note "Location: R6 | Size: L"
+!init madd "Ogrillon Ogre" -name 6Ogrillon -group Ogrillons -note "Location: J12 | Size: L"
 ```
 
 Then, as its own message:
@@ -133,13 +138,20 @@ Fallback: `!map -mapsize 20x16 -options c50 -mapbg https://raw.githubusercontent
   - *Read when triggered:* "The board lifts, and the wallow gurgles away down the ditch."
 - **Whispering Lanterns (global):** at initiative 20.
 
-**Monsters:** the Bugbear Warriors stand at the wallow's north edge; the Boars start in the pen.
+**Monsters:** the Bugbear Warriors ring the wallow; the Boars start in the pen.
 
 ```
 !multiline
 !i reroll
 !init madd "Bugbear Warrior" -name 1Bugbear -group Bugbears -note "Location: H8 | Size: M"
 !init madd "Bugbear Warrior" -name 2Bugbear -group Bugbears -note "Location: K8 | Size: M"
+!init madd "Bugbear Warrior" -name 3Bugbear -group Bugbears -note "Location: E7 | Size: M"
+!init madd "Bugbear Warrior" -name 4Bugbear -group Bugbears -note "Location: N7 | Size: M"
+!init madd "Bugbear Warrior" -name 5Bugbear -group Bugbears -note "Location: Q8 | Size: M"
+!init madd "Bugbear Warrior" -name 6Bugbear -group Bugbears -note "Location: D11 | Size: M"
+!init madd "Bugbear Warrior" -name 7Bugbear -group Bugbears -note "Location: O11 | Size: M"
+!init madd "Bugbear Warrior" -name 8Bugbear -group Bugbears -note "Location: H15 | Size: M"
+!init madd "Bugbear Warrior" -name 9Bugbear -group Bugbears -note "Location: M15 | Size: M"
 !init madd Boar -name 1Boar -group Boars -note "Location: P3 | Size: M"
 !init madd Boar -name 2Boar -group Boars -note "Location: R3 | Size: M"
 !init madd Boar -name 3Boar -group Boars -note "Location: P5 | Size: M"
@@ -258,7 +270,7 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
   - *Read when triggered:* "The dark between the lanterns leans in, and it is hungry."
 - **Thousand Lanterns (once):** when the Keeper first drops to **48 HP or fewer** (from 97), each creature within 20 ft (4 squares) of him makes a DC 13 Dex save: 3d6 fire, half on a success. Its *Disguise Self* ends, revealing its true form.
   - *Read when triggered:* "Every lantern in the shrine flares blue at once. The old monk's face splits, and a lion-bodied fiend with a woman's torso and a cruel smile unfolds out of it."
-- **The Lady's Lamp:** from any square touching **L3**, an action with fire (torch, the tinderbox from **O2**, or a fire spell) or with a DC 13 Wis (Religion) check lights it. Lit: Bright Light 30 ft; the Keeper's *Disguise Self* ends, and the Keeper's Corrupting Touch can't charm or poison. A Hobgoblin War Mage adjacent to the Lamp can snuff it as an action (it can be relit).
+- **The Lady's Lamp:** from any square touching **L3**, an action with fire (torch, the tinderbox from **O2**, or a fire spell) or with a DC 13 Wis (Religion) check lights it. Lit: Bright Light 30 ft; the Keeper's *Disguise Self* ends, and the Keeper's Corrupting Touch can't charm or poison. A Hobgoblin Iron Shadow adjacent to the Lamp can snuff it as an action (it can be relit).
   - *Read when triggered:* "Gold light pours from the lamp and races up the walls, and every shadow in the shrine flinches."
 
 **Monsters:** the Keeper is disguised as Brother Osric, so his token uses the neutral label **Keeper**.
@@ -267,14 +279,14 @@ Fallback: `!map -mapsize 24x20 -options c50 -mapbg https://raw.githubusercontent
 !multiline
 !init remove "Whispering Lanterns"
 !init add 0 "Hungry Dark" -p 20 -desc "Init 20: each PC outside the Lady's Lamp's light (everyone until it's lit; once lit, beyond 30 ft of L3) makes a DC 13 Wis save. Fail: 2d6 psychic and Disadvantage on its next attack roll."
-!init add 0 "Ladys Lamp" -p 0 -desc "Objective at L3. Action with fire, or DC 13 Religion, lights it: 30 ft Bright Light; the Keeper's Disguise Self ends, and its Corrupting Touch can't charm or poison. An adjacent Hobgoblin War Mage can snuff it as an action."
+!init add 0 "Ladys Lamp" -p 0 -desc "Objective at L3. Action with fire, or DC 13 Religion, lights it: 30 ft Bright Light; the Keeper's Disguise Self ends, and its Corrupting Touch can't charm or poison. An adjacent Hobgoblin Iron Shadow can snuff it as an action."
 !i reroll
 !init madd Lamia -name Keeper -note "Location: L5 | Size: L (disguised as Brother Osric)"
-!init madd "Hobgoblin War Mage" -name 1WarMage -group WarMages -note "Location: H6 | Size: M"
-!init madd "Hobgoblin War Mage" -name 2WarMage -group WarMages -note "Location: P6 | Size: M"
-!init madd "Hobgoblin War Mage" -name 3WarMage -group WarMages -note "Location: C9 | Size: M"
-!init madd "Hobgoblin War Mage" -name 4WarMage -group WarMages -note "Location: U9 | Size: M"
-!init madd "Hobgoblin War Mage" -name 5WarMage -group WarMages -note "Location: K12 | Size: M"
+!init madd "Hobgoblin Iron Shadow" -name 1IronShadow -group IronShadows -note "Location: H6 | Size: M"
+!init madd "Hobgoblin Iron Shadow" -name 2IronShadow -group IronShadows -note "Location: P6 | Size: M"
+!init madd "Hobgoblin Iron Shadow" -name 3IronShadow -group IronShadows -note "Location: C9 | Size: M"
+!init madd "Hobgoblin Iron Shadow" -name 4IronShadow -group IronShadows -note "Location: U9 | Size: M"
+!init madd "Hobgoblin Iron Shadow" -name 5IronShadow -group IronShadows -note "Location: K12 | Size: M"
 !init opt DM -p 20
 !init opt "Hungry Dark" -p 20
 ```
